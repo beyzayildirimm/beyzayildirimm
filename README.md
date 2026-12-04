@@ -1,4 +1,4 @@
-# Hi, I'm Beyza 👋
+# Hi, I'm Beyza 
 
 I'm a Software Engineering student at Izmir University of Economics. I'm interested in artificial intelligence, search algorithms, and building software projects. I'm also interested in large language models (LLMs) and have previously worked on an AI project.
 
