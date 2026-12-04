@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Beyza 👋
 
-<!--
-**beyzayildirimm/beyzayildirimm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineering student at Izmir University of Economics. I'm interested in artificial intelligence, search algorithms, and building software projects. I'm also interested in large language models (LLMs) and have previously worked on an AI project.
 
-Here are some ideas to get you started:
+## Programming Languages
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Java · Python · C++
+
+## Projects
+
+- [Key Maze](https://github.com/beyzayildirimm/Key_Maze) — A Tkinter app that visualizes UCS and A* in a key-and-door maze.
+- [SE226_LAB](https://github.com/beyzayildirimm/SE226_LAB) — Python lab work.
+- **Image Description to Material Classification** *(Private)* — A Python project exploring image-based material classification.
+- **SE-115-MAP** *(Private)* — A program for finding the fastest route and its travel time.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/beyza-makbule-yildirim-43a846298)
